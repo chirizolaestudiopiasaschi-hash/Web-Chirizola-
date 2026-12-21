@@ -1,0 +1,51 @@
+# Tanda 21/12/2026
+
+- Nueva portada: fallecimiento-beneficiario-fideicomiso-transmision-derechos
+- Retrospectivas completadas: aceptar-renunciar-herencia-argentina, fideicomiso-o-mandato-diferencias-administrar-bienes
+- Pendientes de miniatura detectados en índice (46):
+- /blog/atribucion-preferencial-empresa-sucesion-articulo-2380
+- /blog/protocolo-empresa-familiar-clausulas-valor-juridico
+- /blog/pactos-herencia-futura-empresas-familiares-articulo-1010
+- /blog/fallecimiento-socio-gerente-srl-continuidad-administracion
+- /blog/fideicomiso-familiar-clausulas-control-fiduciario
+- /blog/ley-27826-reduccion-multas-arca-pymes
+- /blog/declaratoria-herederos-buenos-aires-cambios-dtr-4-2026
+- /blog/tracto-abreviado-sucesion-vender-inmueble
+- /blog/heredero-vive-casa-heredada-compensacion
+- /blog/fideicomiso-inmobiliario-argentina-que-revisar-antes-invertir
+- /blog/igj-11-2026-constitucion-sociedades-sas
+- /blog/cesion-derechos-hereditarios-argentina
+- /blog/empresa-familiar-sucesion-continuidad-negocio
+- /blog/fondos-asistencia-laboral-2026-fideicomisos-empresas
+- /blog/muerte-socio-sucesion-continuidad-empresa
+- /blog/fideicomiso-testamento-donacion-planificacion-sucesoria
+- /blog/factura-credito-electronica-mipyme-plazo-noviembre-2026
+- /blog/derecho-empresarial-ya-no-puede-llegar-tarde
+- /blog/la-cnv-cambio-la-memoria-informar-ya-no-es-llenar-un-casillero
+- /blog/el-directorio-firma-la-consultora-no-responde-en-su-lugar
+- /blog/tu-pyme-puede-estar-fuera-de-la-norma-y-adentro-de-la-exigencia
+- /blog/la-cnv-creo-el-contenedor-que-va-adentro
+- /blog/europa-redujo-el-reporte-riesgo-contractual
+- /blog/cuotas-srl-sucesion-muerte-socio-herederos
+- /blog/fideicomiso-administracion-argentina-como-funciona
+- /blog/fideicomiso-en-garantia-argentina-empresas
+- /blog/fideicomiso-sucesorio-argentina-planificacion-patrimonial
+- /blog/ia-empresas-datos-confidenciales-protocolo
+- /blog/ventas-pyme-rentabilidad-canales-online-local
+- /blog/gobernanza-ia-pymes-permisos-responsabilidad
+- /blog/mora-empresaria-pyme-capital-trabajo
+- /blog/agentes-ia-pymes-control-humano-permisos
+- /blog/competir-productos-importados-pyme-margen
+- /blog/ia-pymes-productividad-rentabilidad-procesos
+- /blog/dependencia-plataformas-pymes-mercado-libre-whatsapp
+- /blog/rondas-negocios-pymes-como-prepararse-contratos
+- /blog/exporta-simple-2026-pymes-exportar
+- /blog/ventas-pyme-consumo-ecommerce-estrategia
+- /blog/rifl-2026-reduccion-contribuciones-patronales-pymes
+- /blog/certificado-mipyme-2026-parametros-beneficios-pymes
+- /blog/empresa-problema-legal-usar-ia
+- /blog/facturacion-no-es-caja-pyme-vende-mas-y-esta-peor
+- /blog/como-pyme-convertirse-proveedor-gran-empresa
+- /blog/ley-27802-modernizacion-laboral-pymes
+- /blog/deja-de-administrar-a-ciegas-guia-emprendedores
+- /blog/abogado-empresas-mar-del-plata
