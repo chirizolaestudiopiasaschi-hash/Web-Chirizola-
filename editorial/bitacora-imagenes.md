@@ -193,3 +193,9 @@
 - /blog/ley-27802-modernizacion-laboral-pymes
 - /blog/deja-de-administrar-a-ciegas-guia-emprendedores
 - /blog/abogado-empresas-mar-del-plata
+
+
+# Tanda 27/12/2026
+- Nueva: /blog/votar-cuotas-acciones-socio-fallecido-medidas-urgentes-sucesion · ilustración original.
+- Retrospectivas: tracto-abreviado-sucesion-vender-inmueble, heredero-vive-casa-heredada-compensacion. Fechas preservadas; portada, índice, alt, OG/Twitter y schema.
+- Pendientes: 38, según listado de 26/12 menos las dos completadas.
