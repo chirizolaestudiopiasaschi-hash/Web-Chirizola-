@@ -199,3 +199,9 @@
 - Nueva: /blog/votar-cuotas-acciones-socio-fallecido-medidas-urgentes-sucesion · ilustración original.
 - Retrospectivas: tracto-abreviado-sucesion-vender-inmueble, heredero-vive-casa-heredada-compensacion. Fechas preservadas; portada, índice, alt, OG/Twitter y schema.
 - Pendientes: 38, según listado de 26/12 menos las dos completadas.
+
+
+# Tanda 28/12/2026
+- Nueva: /blog/fiduciario-vender-hipotecar-inmueble-fideicomiso-articulo-1688 · portada original propia.
+- Retrospectivas: fideicomiso-inmobiliario-argentina-que-revisar-antes-invertir y cesion-derechos-hereditarios-argentina. Miniatura, portada visible, alt, OG/Twitter y BlogPosting.image; fechas originales conservadas.
+- Pendientes según anterior registro: 36. La nota del 27 se mantiene en publicaciones recientes.
